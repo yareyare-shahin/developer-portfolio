@@ -1,0 +1,1261 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Beginner Developer Ecosystem Portfolio \055 Capstone Report \050Shahin\051)
+/Author (Shahin)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 6
+/Kids [ 4 0 R 13 0 R 16 0 R 19 0 R 24 0 R 28 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F1-1 8 0 R
+/F2 9 0 R
+/F2-0 10 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4609
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .870588 .901961 RG
+n 51.02362 36.85039 m 544.252 36.85039 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 22.67717 Tm (Beginner Developer Ecosystem Portfolio) Tj T* ET
+BT 1 0 0 1 520.4845 22.67717 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 705.4961 cm
+Q
+q
+1 0 0 1 57.02362 687.4961 cm
+q
+.321569 .392157 .466667 rg
+BT 1 0 0 1 0 6 Tm /F1 12 Tf 18 TL 151.2682 0 Td (CAPSTONE PROJECT REPORT) Tj T* -151.2682 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 621.4961 cm
+q
+BT 1 0 0 1 0 35 Tm 131.9737 0 Td 29 TL /F2 23 Tf .090196 .196078 .301961 rg (Beginner Developer) Tj  T* -2.553027 0 Td (Ecosystem Portfolio) Tj T* -129.4207 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 571.4961 cm
+q
+.321569 .392157 .466667 rg
+BT 1 0 0 1 0 24 Tm /F1 12 Tf 18 TL 8.852173 0 Td (A first-semester practical portfolio demonstrating Linux, Bash, Python APIs, GitHub and) Tj T* 161.73 0 Td (professional development.) Tj T* -170.5822 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 512.4724 cm
+Q
+q
+1 0 0 1 80.7874 274.3622 cm
+q
+.917647 .945098 .964706 rg
+n 0 238.1102 136.063 -238.1102 re f*
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 218.1024 Tm (Student Name) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 218.1024 Tm (________________________________) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 184.0866 Tm (Course / Programme) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 184.0866 Tm (BCA) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 150.0709 Tm (Semester) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 150.0709 Tm (First Semester) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 116.0551 Tm (Roll Number) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 116.0551 Tm (________________________________) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 82.03937 Tm (College / University) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 82.03937 Tm (________________________________) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 48.02362 Tm (Academic Session) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 48.02362 Tm (________________________________) Tj T* ET
+.090196 .196078 .301961 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 9 14.00787 Tm (GitHub Repository) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 145.063 14.00787 Tm (https://github.com/your-username/DeveloperPortfolio) Tj T* ET
+q
+1 J
+1 j
+.788235 .831373 .870588 RG
+.5 w
+n 0 238.1102 m 433.7008 238.1102 l S
+n 0 0 m 433.7008 0 l S
+n 0 0 m 0 238.1102 l S
+n 433.7008 0 m 433.7008 238.1102 l S
+n 0 204.0945 m 433.7008 204.0945 l S
+n 0 170.0787 m 433.7008 170.0787 l S
+n 0 136.063 m 433.7008 136.063 l S
+n 0 102.0472 m 433.7008 102.0472 l S
+n 0 68.0315 m 433.7008 68.0315 l S
+n 0 34.01575 m 433.7008 34.01575 l S
+n 136.063 0 m 136.063 238.1102 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 223.3386 cm
+Q
+q
+1 0 0 1 57.02362 205.3386 cm
+q
+.321569 .392157 .466667 rg
+BT 1 0 0 1 0 6 Tm /F1 12 Tf 18 TL 24.86617 0 Td (Submitted in partial fulfilment of the first-semester capstone project requirements.) Tj T* -24.86617 0 Td ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+224.85 488.3898 165 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 492.5898 Tm
+(Shahin) Tj
+T*
+ET
+1 1 1 rg
+n
+224.85 386.3898 165 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 390.5898 Tm
+(2601060155) Tj
+T*
+ET
+1 1 1 rg
+n
+224.85 352.2898 165 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 356.4898 Tm
+(KRMU) Tj
+T*
+ET
+1 1 1 rg
+n
+224.85 318.2898 165 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 322.4898 Tm
+(2026\05527) Tj
+T*
+ET
+1 1 1 rg
+n
+224.85 284.3098 215 13 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 288.5098 Tm
+(https\072\057\057github\056com\057shahin\057DeveloperPortfolio) Tj
+T*
+ET
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.917647 0.945098 0.964706 rg
+n
+88 420.0898 120 13.5 re
+f*
+0.121569 0.227451 0.372549 rg
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 89.8 424.5898 Tm
+(Submitted To) Tj
+T*
+ET
+1 1 1 rg
+n
+224.5 420.0898 200 13.5 re
+f*
+0 0 0 rg
+BT
+/F1-1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 424.5898 Tm
+(Shahjad) Tj
+T*
+ET
+0.917647 0.945098 0.964706 rg
+n
+88 317.9898 120 13.5 re
+f*
+0.121569 0.227451 0.372549 rg
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 89.8 322.4898 Tm
+(Gmail) Tj
+T*
+ET
+1 1 1 rg
+n
+224.5 317.9898 200 13.5 re
+f*
+0 0 0 rg
+BT
+/F1-1 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 225.85 322.4898 Tm
+(yareyare0217\100gmail\056com) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 9 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 4812
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .870588 .901961 RG
+n 51.02362 36.85039 m 544.252 36.85039 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 22.67717 Tm (Beginner Developer Ecosystem Portfolio) Tj T* ET
+BT 1 0 0 1 520.4845 22.67717 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 764.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (1. Project Overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 742.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Project title:) Tj /F1 9.2 Tf ( Beginner Developer Ecosystem Portfolio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 694.8661 cm
+q
+BT 1 0 0 1 0 32.8 Tm -0.085274 Tw 14 TL /F1 9.2 Tf 0 0 0 rg (This project brings together practical skills developed during the semester. It is organised as a public GitHub repository) Tj T* 0 Tw (named ) Tj /F2 9.2 Tf (DeveloperPortfolio) Tj /F1 9.2 Tf (. The repository contains four main sections, each corresponding to one lab question,) Tj T* (along with screenshots and a main README file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 672.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Understand and document basic Linux commands and system information.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 632.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Write and execute simple Bash scripts for basic automation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 612.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Use Python to request data from a public API and work with JSON responses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 592.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Use Git and GitHub to track and publish project files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 572.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  Prepare professional development documents, including a resume and learning roadmap.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 542.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (2. GitHub Repository Structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 264.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 262.5 Tm /F3 7.5 Tf 10 TL (DeveloperPortfolio/) Tj T* (|) Tj T* (|-- Linux/) Tj T* (|   |-- linux_commands.md) Tj T* (|   |-- system_info.txt) Tj T* (|) Tj T* (|-- ShellScripts/) Tj T* (|   |-- hello.sh) Tj T* (|   |-- calculator.sh) Tj T* (|   |-- date_time.sh) Tj T* (|) Tj T* (|-- API/) Tj T* (|   |-- api_script.py) Tj T* (|   |-- api_data.json) Tj T* (|) Tj T* (|-- Portfolio/) Tj T* (|   |-- Resume.pdf) Tj T* (|   |-- LearningRoadmap.md) Tj T* (|   |-- LinkedIn.png) Tj T* (|) Tj T* (|-- Screenshots/) Tj T* (|   |-- linux/) Tj T* (|   |-- shell-scripts/) Tj T* (|   |-- api-git/) Tj T* (|   |-- portfolio/) Tj T* (|) Tj T* (|-- README.md) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 232.8661 cm
+q
+.909804 .839216 .603922 RG
+.5 w
+1 .968627 .87451 rg
+n -7 -7 495.2283 38 re B*
+Q
+q
+.376471 .294118 .098039 rg
+BT 1 0 0 1 0 15.5 Tm /F1 8.5 Tf 12 TL (The filenames above are suggested examples. If the lab manual specifies particular commands, scripts or API tasks, use those) Tj T* (requirements in place of the examples.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 202.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (3. Q1 \226 Linux Commands and System Documentation \(CO1\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 180.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Aim:) Tj /F1 9.2 Tf ( To practise common Linux commands and record basic system information.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 158.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Commands and their purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 80.7874 57.86614 cm
+q
+.090196 .196078 .301961 rg
+n 0 96 433.7008 -24 re f*
+1 1 1 rg
+n 0 72 433.7008 -24 re f*
+.960784 .972549 .980392 rg
+n 0 48 433.7008 -24 re f*
+1 1 1 rg
+n 0 24 433.7008 -24 re f*
+1 1 1 rg
+BT /F2 8.5 Tf 12 TL ET
+BT 1 0 0 1 7 81.5 Tm (Command) Tj T* ET
+BT 1 0 0 1 143.063 81.5 Tm (Purpose) Tj T* ET
+0 0 0 rg
+BT /F1 8.5 Tf 12 TL ET
+BT 1 0 0 1 7 57.5 Tm (pwd) Tj T* ET
+BT 1 0 0 1 143.063 57.5 Tm (Displays the current working directory.) Tj T* ET
+BT 1 0 0 1 7 33.5 Tm (ls) Tj T* ET
+BT 1 0 0 1 143.063 33.5 Tm (Lists files and folders.) Tj T* ET
+BT 1 0 0 1 7 9.5 Tm (mkdir foldername) Tj T* ET
+BT 1 0 0 1 143.063 9.5 Tm (Creates a new directory.) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .87451 RG
+.35 w
+n 0 96 m 433.7008 96 l S
+n 0 0 m 0 96 l S
+n 433.7008 0 m 433.7008 96 l S
+n 0 0 m 433.7008 0 l S
+n 0 72 m 433.7008 72 l S
+n 0 48 m 433.7008 48 l S
+n 0 24 m 433.7008 24 l S
+n 136.063 0 m 136.063 96 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+46 220.5898 504 44.5 re
+f*
+Q
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 18 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1749
+>>
+stream
+Gau0C>Ar7S'RnB33;#>V8J,.%-qh^SdPP/eZrjUNfY]fcZ:)`LF`Bi"Qi6b$l=S/(j()h57(1$TkK!$2;6]OWbA3IF]Ucn"(CHDCC^H=>%^Q[b3BR(`6p0444pU)XQK*6UI#Ii"$@i&$P_)8Z`U##UHV-E@Z@,9ZiLDU"o-f?_UY<FT*94i<XV9H%e8^%YL\hhhic)s/4ihQ$!j,sKSM3O1Y"N&f,qscuDIo8o*8ZN6&SGnWFW"fV;/)0.<L2r^(<c%]AtNLT@[qQm15g+44+3#g_6!^LUN):X2_(Cf>gMLcV3ogJo+)L5*36.F&A2*t(<<S8K*e>CD<_/2D;n`b#H*MJ/mrsV2U/.^iI"1NPQnDZ^<<`?q!DKA=f]NCK9e6pQQ(,$6+_LuW<7=s@$[qN&g%Op$6KJ,+1Cme"mX`P)0b?i99LEWL,YH>RoiV$,CWYRlV*.q\5g[0Id$mJbc_J0&Kn(tOf(Jh%X;oW5%]"*JP:1j!CS[ZU!E4!19?Mm/>lO]?Y)MI&%H>Mhat59K1?)k,p4c0>bi8F<Q2Q$Rn%8e.*r2SC./@j)1B:`!A0p_kI@pZ_F+R*_:(#@n^ce<bX]UJU\^q4FID5^TOjGWF_`p,crgs`?n#SOoRhVHH)l%L$VX<h;\7&S5?@XXI'm&_oJ7N`K6>F:NHJ6_/J0mE4QmfpL7E_5s3F3RXm'K9e_DT&Rb/,*[p5/6cCh^*`8"0c;N!BXXQg+p<)5E0V=9#+p6!m0D_5)i"`)<[J-Nt.;M)OqB^`NpZbA6(Z&7o"=i%^^!?&&HJ9T6>mhLXs]Wb^iCcab[)dFE]Fns^t%n(Hg_]5:mqZl5I]%B5`GKO3KN=[PgVHXMVJf9N$+t9Y)at[-Y^3g3LF_pPF;BdOZ[1I%#H>RIX''crgr-4Kbl544I>m5N#A&o+hVlU3CDL+=NauIuH/KJaA=-$O.%fSH`Jt0>bi]E^cOR<d_Z.d[2gH<#ZG:MH"/+n^2d\5d4A#ejYEWU!]a84Z7aOCk3I7M[fl-6So>&k$1_;2!d=eXH$2KTJ;UtnXDK_<Fu<_Ec_9?)L,5Rp'HM??JG``eR:f3U#Wio*f\7$;6(,(]=k+VEj'UhZ/pCgnr2OXDmnik[Tm2Y*'[a(3fk@<ce4IbpaIgC`;ZHtjY+$='+:21mo!;g97['q?($X!f&D=LlGik2V@af_kL^ES5FU*;DfVSBGFC!OE3OZ:ED+.)H%80*3Fe:b*-uAdca0$RO9V15G$ld.4q#<E,drH3P^nN2Y:c)!i]$0hL#E8`GM,PD)[X=IIb5=G3^`7dj&>YM_&G,G*)rQ97L`:A4#9glp-Oi[g">a.H<gIn4]?)PipPggG4"4\ErD+:R86L]\XiSlKDc$nnb>rBH"MO_)/7BZ&R=$m?V,ko*$X3-sXFDWFDW=sOK<T>:ebI=b)LYS)(((QDtG0+sC(#PJR4cc>Ws!,l7"5Frs8n)mEMd!62r6r/S,58LMilWAm-:\nTp]$ug7p_u]+(F(n6"kN.7T+)=>ZoSEhX/s%!G>`SN9m41iRs0\i778;pR7>CM,o9\LKa7c#`(T+We]LG^/+P<kQgt\uWG?u^aM-!gc#Lpb'^*\tVk*ojdlCb@=2#KQi@;qnGk8/W94Ka1IT2:0NPaU&6`p<bD]fpYQ+?DQ2'Dg_L2dgUqd0qg)<Flk(=R!CGeH'75o!fVPZeiBh+Z&)%Enqr7hO\V95S3Jb2/Pfeo;Hn7UPHJmK,oY!C*-%rr~>
+endstream
+endobj
+18 0 obj
+<<
+/F1 6 0 R
+/F2 9 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 21 0 R
+/F1-1 22 0 R
+/F2 9 0 R
+/F2-0 23 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 5664
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .870588 .901961 RG
+n 51.02362 36.85039 m 544.252 36.85039 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 22.67717 Tm (Beginner Developer Ecosystem Portfolio) Tj T* ET
+BT 1 0 0 1 520.4845 22.67717 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 764.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (5. Q3 \226 API Interaction, Python and Git \(CO3\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 742.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Aim:) Tj /F1 9.2 Tf ( To retrieve data from a public API using Python, understand JSON, and publish the work using Git and GitHub.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 720.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Example API) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 700.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.8 Tm /F1 9.2 Tf 14 TL (This sample uses JSONPlaceholder, a public test API. The endpoint below returns a sample post in JSON format.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 678.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Python script: api_script.py) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 513.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 152.5 Tm /F3 7.5 Tf 10 TL (import json) Tj T* (from urllib.request import urlopen) Tj T*  T* (url = "https://jsonplaceholder.typicode.com/posts/1") Tj T*  T* (with urlopen\(url\) as response:) Tj T* (    data = json.loads\(response.read\(\).decode\("utf-8"\)\)) Tj T*  T* (print\("API response:"\)) Tj T* (print\("Title:", data["title"]\)) Tj T* (print\("Body:", data["body"]\)) Tj T*  T* (with open\("api_data.json", "w", encoding="utf-8"\) as file:) Tj T* (    json.dump\(data, file, indent=4\)) Tj T*  T* (print\("Response saved in api_data.json"\)) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 491.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.8 Tm /F1 9.2 Tf 14 TL (Run the program with:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 475.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2.5 Tm /F3 7.5 Tf 10 TL (python api_script.py) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 439.8661 cm
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (The program requests a sample post, converts the JSON response into Python data, prints selected fields and saves) Tj T* (the complete response to ) Tj /F3 9.2 Tf (api_data.json) Tj /F1 9.2 Tf (. An internet connection is required when running the request.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 417.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Basic Git workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 352.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52.5 Tm /F3 7.5 Tf 10 TL (git init) Tj T* (git add .) Tj T* (git commit -m "Add beginner developer portfolio") Tj T* (git branch -M main) Tj T* (git remote add origin https://github.com/your-username/DeveloperPortfolio.git) Tj T* (git push -u origin main) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 320.8661 cm
+q
+.909804 .839216 .603922 RG
+.5 w
+1 .968627 .87451 rg
+n -7 -7 495.2283 38 re B*
+Q
+q
+BT 1 0 0 1 0 15.5 Tm 12 TL /F1 8.5 Tf .376471 .294118 .098039 rg (Replace ) Tj /F3 8.5 Tf (your-username) Tj /F1 8.5 Tf ( with your own GitHub username. If the repository is already cloned from GitHub, do not run ) Tj /F3 8.5 Tf (git) Tj T* (init) Tj /F1 8.5 Tf ( or add the remote again; use ) Tj /F3 8.5 Tf (git add) Tj /F1 8.5 Tf (, ) Tj /F3 8.5 Tf (git commit) Tj /F1 8.5 Tf ( and ) Tj /F3 8.5 Tf (git push) Tj /F1 8.5 Tf ( for later updates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 284.8661 cm
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Evidence to add:) Tj /F1 9.2 Tf ( Include the Python file, the actual API JSON response, and screenshots of the program output and) Tj T* (Git commit/push.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 254.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (6. Q4 \226 Professional Portfolio \(CO4\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 232.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Aim:) Tj /F1 9.2 Tf ( To create a basic professional presence and plan future learning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 210.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (A. Resume) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 162.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.8 Tm /F1 9.2 Tf 14 TL (Prepare a one-page PDF resume containing your name and contact details, career objective, education, technical) Tj T* -0.027337 Tw (skills, academic projects, certifications \(if any\), and relevant achievements. Keep all information accurate. Do not claim) Tj T* 0 Tw (experience or skills you have not yet acquired.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 140.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (B. LinkedIn profile) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 92.86614 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (Create or update a LinkedIn profile using a professional photo if you choose, a clear headline, a short About section,) Tj T* (education details and beginner-level skills. Take a screenshot of the completed profile and save it as ) Tj /F3 9.2 Tf (LinkedIn.png) Tj /F1 9.2 Tf  T* (in the Portfolio folder. Avoid showing private contact information in public screenshots.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 70.86614 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (C. GitHub profile) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+162 362.3898 252 10.5 re
+f*
+0 0 0 rg
+BT
+/F2-0 7.5 Tf
+9 TL
+ET
+BT
+1 0 0 1 163 365.6898 Tm
+(https\072\057\057github\056com\057shahin\057DeveloperPortfolio\056git) Tj
+T*
+ET
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+46 311.0898 504 41.9 re
+f*
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 26 0 R
+/F2 9 0 R
+/F2-0 27 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 6494
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .870588 .901961 RG
+n 51.02362 36.85039 m 544.252 36.85039 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 22.67717 Tm (Beginner Developer Ecosystem Portfolio) Tj T* ET
+BT 1 0 0 1 520.4845 22.67717 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 756.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (Use a clear profile name, a short bio describing your BCA studies and learning interests, and pin the) Tj T* (DeveloperPortfolio repository after publishing it. Make sure the repository visibility is Public.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 734.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (D. Learning roadmap) Tj T* ET
+Q
+Q
+q
+1 0 0 1 80.7874 585.8661 cm
+q
+.090196 .196078 .301961 rg
+n 0 144 433.7008 -24 re f*
+1 1 1 rg
+n 0 120 433.7008 -24 re f*
+.960784 .972549 .980392 rg
+n 0 96 433.7008 -24 re f*
+1 1 1 rg
+n 0 72 433.7008 -24 re f*
+.960784 .972549 .980392 rg
+n 0 48 433.7008 -24 re f*
+1 1 1 rg
+n 0 24 433.7008 -24 re f*
+1 1 1 rg
+BT /F2 7.7 Tf 12 TL ET
+BT 1 0 0 1 6 130.3 Tm (Stage) Tj T* ET
+BT 1 0 0 1 88.20472 130.3 Tm (Learning goals) Tj T* ET
+BT 1 0 0 1 292.2992 130.3 Tm (Evidence / outcome) Tj T* ET
+0 0 0 rg
+BT /F1 7.7 Tf 12 TL ET
+BT 1 0 0 1 6 106.3 Tm (Current semester) Tj T* ET
+BT 1 0 0 1 88.20472 106.3 Tm (Linux basics, Bash, Python basics, Git and GitHub, Markdown) Tj T* ET
+BT 1 0 0 1 292.2992 106.3 Tm (This capstone repository) Tj T* ET
+BT 1 0 0 1 6 82.3 Tm (Next 3 months) Tj T* ET
+BT 1 0 0 1 88.20472 82.3 Tm (Practise Python, problem solving, HTML and CSS) Tj T* ET
+BT 1 0 0 1 292.2992 82.3 Tm (Small practice programs and a basic webpage) Tj T* ET
+BT 1 0 0 1 6 58.3 Tm (Next 6 months) Tj T* ET
+BT 1 0 0 1 88.20472 58.3 Tm (Learn JavaScript, SQL and database fundamentals) Tj T* ET
+BT 1 0 0 1 292.2992 58.3 Tm (A simple interactive website and database exercises) Tj T* ET
+BT 1 0 0 1 6 34.3 Tm (Next 12 months) Tj T* ET
+BT 1 0 0 1 88.20472 34.3 Tm (Explore APIs, data analysis and one chosen specialisation) Tj T* ET
+BT 1 0 0 1 292.2992 34.3 Tm (A small end-to-end beginner project) Tj T* ET
+BT 1 0 0 1 6 10.3 Tm (Ongoing) Tj T* ET
+BT 1 0 0 1 88.20472 10.3 Tm (Improve communication, documentation and collaboration) Tj T* ET
+BT 1 0 0 1 292.2992 10.3 Tm (Updated resume, LinkedIn and GitHub projects) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .87451 RG
+.35 w
+n 0 144 m 433.7008 144 l S
+n 0 0 m 433.7008 0 l S
+n 0 0 m 0 144 l S
+n 433.7008 0 m 433.7008 144 l S
+n 0 120 m 433.7008 120 l S
+n 0 96 m 433.7008 96 l S
+n 0 72 m 433.7008 72 l S
+n 0 48 m 433.7008 48 l S
+n 0 24 m 433.7008 24 l S
+n 82.20472 0 m 82.20472 144 l S
+n 286.2992 0 m 286.2992 144 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 568.8661 cm
+q
+.321569 .392157 .466667 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (This roadmap is a suggested learning sequence. Adjust it to your interests and the topics covered in your course.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 538.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (7. README.md Documentation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 502.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.8 Tm /F1 9.2 Tf 14 TL (The README file is the first page visitors see when they open the GitHub repository. It should briefly introduce the) Tj T* (project, explain the folder structure, list the skills demonstrated and identify the author.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 286.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 202.5 Tm /F3 7.5 Tf 10 TL (# Beginner Developer Ecosystem Portfolio) Tj T*  T* (## About) Tj T* (A first-semester BCA portfolio demonstrating practical) Tj T* (work in Linux, Bash, Python APIs, GitHub and professional) Tj T* (development.) Tj T*  T* (## Repository Sections) Tj T* (- Linux: commands and system documentation) Tj T* (- ShellScripts: Bash automation scripts) Tj T* (- API: Python API program and JSON response) Tj T* (- Portfolio: resume and learning roadmap) Tj T* (- Screenshots: evidence from all four labs) Tj T*  T* (## Skills) Tj T* (Linux | Bash | Python | APIs | JSON | Git | GitHub | Markdown) Tj T*  T* (## Author) Tj T* (Name: Your Name) Tj T* (Course: BCA) Tj T* (Semester: First Semester) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 256.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (8. Screenshots and Submission Checklist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 234.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( Repository named DeveloperPortfolio and set to Public.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 214.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( Linux folder contains command notes and real command outputs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 194.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( ShellScripts folder contains tested and working scripts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 174.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( API folder contains the Python program and the actual JSON response.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 154.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( Git history shows meaningful commits and the project has been pushed to GitHub.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 134.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( Portfolio folder contains the resume PDF, learning roadmap and LinkedIn evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 114.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( GitHub profile is complete and the repository is visible on the profile.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 94.86614 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( Screenshots folder contains clear evidence for all four lab sections.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 74.86614 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( README.md is present in the root folder and explains the project.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+90.5 306.3898 42 10 re
+f*
+0 0 0 rg
+BT
+/F2-0 7.5 Tf
+9 TL
+ET
+BT
+1 0 0 1 91 309.8898 Tm
+(Shahin) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 30 0 R
+/F2 9 0 R
+/F3 11 0 R
+/F4 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 2029
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .870588 .901961 RG
+n 51.02362 36.85039 m 544.252 36.85039 l S
+BT /F1 7.5 Tf 9 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 22.67717 Tm (Beginner Developer Ecosystem Portfolio) Tj T* ET
+BT 1 0 0 1 520.4845 22.67717 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+BT 1 0 0 1 0 4.8 Tm 14 TL /F1 9.2 Tf 0 0 0 rg (\177) Tj (  ) Tj /F4 9.2 Tf 14 TL (n) Tj /F1 9.2 Tf 14 TL ( All personal details and screenshots have been checked for accuracy and privacy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 740.8661 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (9. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 676.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.8 Tm /F1 9.2 Tf 14 TL (The Beginner Developer Ecosystem Portfolio provides a structured record of practical learning during the first) Tj T* (semester. Through this project, I practise using Linux commands, writing Bash scripts, retrieving API data with Python,) Tj T* (managing files with Git and GitHub, documenting work in Markdown, and planning my professional development. The) Tj T* (repository can be expanded as I learn new tools and technologies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 654.8661 cm
+q
+.141176 .376471 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Important submission note) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 613.8661 cm
+q
+.909804 .839216 .603922 RG
+.5 w
+1 .968627 .87451 rg
+n -7 -7 495.2283 50 re B*
+Q
+q
+.376471 .294118 .098039 rg
+BT 1 0 0 1 0 27.5 Tm /F1 8.5 Tf 12 TL (This PDF is a report/template based on the capstone brief provided. It does not replace the required public GitHub repository or) Tj T* -0.008864 Tw (the actual lab evidence. Before submission, fill in your details, run and test the sample scripts, save your own API response, add) Tj T* 0 Tw (your real screenshots, and replace any sample or placeholder information with your completed work.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+46 601.3898 504 69 re
+f*
+Q
+
+endstream
+endobj
+30 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000015 00000 n 
+0000000155 00000 n 
+0000000249 00000 n 
+0000000298 00000 n 
+0000000588 00000 n 
+0000005249 00000 n 
+0000005356 00000 n 
+0000005463 00000 n 
+0000005570 00000 n 
+0000005682 00000 n 
+0000005795 00000 n 
+0000005901 00000 n 
+0000005985 00000 n 
+0000006253 00000 n 
+0000011118 00000 n 
+0000011226 00000 n 
+0000011428 00000 n 
+0000013270 00000 n 
+0000013334 00000 n 
+0000013628 00000 n 
+0000019345 00000 n 
+0000019453 00000 n 
+0000019561 00000 n 
+0000019667 00000 n 
+0000019948 00000 n 
+0000026495 00000 n 
+0000026603 00000 n 
+0000026709 00000 n 
+0000026977 00000 n 
+0000029059 00000 n 
+trailer
+<<
+/Size 31
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+29167
+%%EOF
